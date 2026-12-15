@@ -180,7 +180,7 @@ Transform:
   m_GameObject: {fileID: 300172546}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 14.09, y: -5.32, z: 0}
+  m_LocalPosition: {x: 14.1, y: -3.5, z: 0}
   m_LocalScale: {x: 27.429985, y: 1.0951998, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -834,7 +834,7 @@ Transform:
   m_GameObject: {fileID: 976203025}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -14.27, y: -5.32044, z: 0}
+  m_LocalPosition: {x: -14.3, y: -3.5, z: 0}
   m_LocalScale: {x: 27.429985, y: 1.0951998, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -957,6 +957,7 @@ GameObject:
   - component: {fileID: 1209920649}
   - component: {fileID: 1209920648}
   - component: {fileID: 1209920651}
+  - component: {fileID: 1209920652}
   m_Layer: 0
   m_Name: Egg
   m_TagString: Untagged
@@ -976,9 +977,9 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_Mass: 0.7
+  m_LinearDamping: 0.6
+  m_AngularDamping: 0
   m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -989,8 +990,8 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
+  m_CollisionDetection: 1
+  m_Constraints: 4
 --- !u!212 &1209920649
 SpriteRenderer:
   serializedVersion: 2
@@ -1059,7 +1060,7 @@ Transform:
   m_GameObject: {fileID: 1209920647}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03, y: 2.82, z: 0}
+  m_LocalPosition: {x: 0.03, y: 3.3, z: 0}
   m_LocalScale: {x: 1, y: 1.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1111,6 +1112,21 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1209920652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209920647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 999496984e831ae4ea9d40d17e4d8e0f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EggMovement
+  Egg: {fileID: 1209920647}
+  speed: 5
+  edge: 13
 --- !u!1 &1464325926
 GameObject:
   m_ObjectHideFlags: 0
@@ -1552,7 +1568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3f27e46233daa84288073cd549a248d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  speed: 8
+  speed: 10
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
